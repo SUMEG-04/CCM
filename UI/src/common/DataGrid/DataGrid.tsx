@@ -145,6 +145,7 @@ function DataGrid<TData = any>({
             {subtitle && <p className="datagrid-subtitle">{subtitle}</p>}
           </div>
           {toolbar && <div className="datagrid-toolbar-slot">{toolbar}</div>}
+          {rowCount}
         </div>
       )}
 
@@ -192,7 +193,7 @@ function DataGrid<TData = any>({
           pagination={pagination}
           paginationPageSize={paginationPageSize}
           animateRows={true}
-          {...gridOptions}
+        {...gridOptions}
         />
       </div>
     </div>
