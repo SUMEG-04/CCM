@@ -13,13 +13,17 @@ export default createModuleFederationConfig({
         './Header': './src/common/Header/Header',
         './Footer': './src/common/Footer/Footer',
         './Layout': './src/common/Layout/Layout',
+        './Sidebar': './src/common/Sidebar/Sidebar',
         './ProtectedRoute': './src/common/ProtectedRoute/ProtectedRoute',
+        './DataGrid': './src/common/DataGrid/DataGrid',
         './AuthContext': './src/context/AuthContext',
     },
     shared:{
         'react': { singleton: true },
         'react-dom': { singleton: true },
         'react-router-dom': { singleton: true },
+        'ag-grid-community': { singleton: true },
+        'ag-grid-react': { singleton: true },
     },
     dts: false,
 });

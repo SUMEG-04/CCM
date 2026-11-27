@@ -3,18 +3,23 @@
   align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
-  padding: 0.85rem 1.5rem;
-  background-color: #1f2937;
-  color: #e5e7eb;
+  padding: 0.35rem 1.25rem;
+  background: linear-gradient(180deg, #ece9d8 0%, #ded9c3 100%);
+  color: #444444;
+  border-top: 1px solid #c7c2ac;
+  flex-shrink: 0;
+  height: 28px;
+  box-sizing: border-box;
 }
 
 .app-footer-copy {
   margin: 0;
-  font-size: 0.85rem;
+  font-size: 0.78rem;
+  color: #555555;
 }
 
 .app-footer-nav {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1rem;
 }

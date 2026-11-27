@@ -1,0 +1,260 @@
+/* ===================================================================
+   DataGrid — Wrapper chrome (header, banners, search bar)
+   The grid itself is themed via AG Grid's JS Theming API (retroTheme).
+   =================================================================== */
+
+.datagrid-root {
+  padding: 4px;
+  max-width: 1200px;
+}
+
+/* Header row: title + toolbar */
+.datagrid-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #d8d3c1;
+  padding-bottom: 8px;
+}
+
+.datagrid-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0;
+  color: #2b3e50;
+}
+
+.datagrid-subtitle {
+  color: #666666;
+  font-size: 0.8rem;
+  margin: 4px 0 0 0;
+}
+
+.datagrid-toolbar-slot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Banners */
+.datagrid-banner {
+  padding: 8px 12px;
+  border-radius: 2px;
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+}
+
+.datagrid-banner--error {
+  background-color: #fdf2f2;
+  color: #991b1b;
+  border: 1px solid #f87171;
+}
+
+.datagrid-banner--success {
+  background-color: #f0faf3;
+  color: #1e6438;
+  border: 1px solid #a8dab5;
+}
+
+/* Search bar */
+.datagrid-search-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.datagrid-search-input {
+  flex: 1;
+  max-width: 420px;
+  padding: 6px 10px;
+  border-radius: 2px;
+  border: 1px solid #7f9db9;
+  font-size: 0.85rem;
+  background-color: #ffffff;
+  outline: none;
+  font-family: Tahoma, 'Segoe UI', sans-serif;
+}
+
+.datagrid-search-input:focus {
+  border-color: #3e6388;
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075),
+    0 0 3px rgba(62, 99, 136, 0.4);
+}
+
+.datagrid-count-pill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #444444;
+  background-color: #ded9c3;
+  padding: 2px 8px;
+  border-radius: 2px;
+  border: 1px solid #c7c2ac;
+  white-space: nowrap;
+}
+
+/* No-rows / loading overlay text */
+.datagrid-overlay {
+  font-size: 0.85rem;
+  color: #888888;
+  font-style: italic;
+  font-family: Tahoma, 'Segoe UI', sans-serif;
+}
+
+/* ===================================================================
+   Shared cell utility classes (consumers use these in cellRenderer)
+   =================================================================== */
+
+.dg-mono {
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 0.82rem;
+}
+
+.dg-bold {
+  font-weight: 700;
+}
+
+.dg-pill {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.dg-pill--source {
+  background-color: #e3dfd0;
+  color: #333333;
+}
+
+.dg-pill--channel {
+  background-color: #d2e4f5;
+  color: #0c3866;
+}
+
+.dg-pill--event {
+  background-color: #e6f4ea;
+  color: #1e6438;
+  border: 1px solid #a8dab5;
+  margin: 1px;
+}
+
+.dg-pill--active {
+  background-color: #e6f4ea;
+  color: #1e6438;
+  border: 1px solid #a8dab5;
+}
+
+.dg-pill--inactive {
+  background-color: #ece9d8;
+  color: #555555;
+  border: 1px solid #c7c2ac;
+}
+
+.dg-pill--running {
+  background-color: #e6f4ea;
+  color: #1e6438;
+  border: 1px solid #a8dab5;
+}
+
+.dg-pill--exited {
+  background-color: #ece9d8;
+  color: #555555;
+  border: 1px solid #c7c2ac;
+}
+
+.dg-tag {
+  display: inline-block;
+  background-color: #f7f5ed;
+  border: 1px solid #d8d3c1;
+  color: #444444;
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-size: 0.74rem;
+  font-family: monospace;
+}
+
+.dg-status-sub {
+  font-size: 0.74rem;
+  color: #666666;
+  margin-left: 6px;
+}
+
+.dg-dest-text {
+  font-size: 0.82rem;
+  color: #444444;
+  margin-left: 6px;
+}
+
+/* Action buttons */
+.dg-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.dg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 2px;
+  border: 1px solid #999999;
+  cursor: pointer;
+  background: linear-gradient(180deg, #ffffff 0%, #ece9d8 100%);
+  color: #222222;
+}
+
+.dg-btn:hover:not(:disabled) {
+  background: #ffffff;
+}
+
+.dg-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.dg-btn--start,
+.dg-btn--activate {
+  color: #1e6438;
+  border-color: #7ab88b;
+  background: linear-gradient(180deg, #f0faf3 0%, #dbf0e2 100%);
+}
+
+.dg-btn--stop,
+.dg-btn--pause {
+  color: #a51d24;
+  border-color: #e5999b;
+  background: linear-gradient(180deg, #fdf2f2 0%, #f9dede 100%);
+}
+
+.dg-btn--delete {
+  color: #555555;
+  border-color: #b0aba0;
+}
+
+.dg-btn--delete:hover:not(:disabled) {
+  background: #fce8e6;
+  color: #a51d24;
+}
+
+/* Refresh button (toolbar slot) */
+.dg-refresh-btn {
+  background: linear-gradient(180deg, #ffffff 0%, #ece9d8 100%);
+  border: 1px solid #7f9db9;
+  border-radius: 2px;
+  padding: 3px 10px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  color: #222222;
+}
+
+.dg-refresh-btn:hover {
+  background: #ffffff;
+}

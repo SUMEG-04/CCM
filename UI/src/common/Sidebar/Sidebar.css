@@ -1,0 +1,136 @@
+.ccm-sidebar {
+  width: 210px;
+  background-color: #f0ede1;
+  border-right: 1px solid #c7c2ac;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.2s ease;
+  overflow-x: hidden;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.ccm-sidebar.collapsed {
+  width: 48px;
+}
+
+.ccm-sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 0.8rem;
+  background: linear-gradient(180deg, #e3dfd0 0%, #d8d3c1 100%);
+  border-bottom: 1px solid #c7c2ac;
+  min-height: 36px;
+  box-sizing: border-box;
+}
+
+.ccm-sidebar.collapsed .ccm-sidebar-header {
+  justify-content: center;
+  padding: 0.6rem 0;
+}
+
+.ccm-sidebar-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #555555;
+  white-space: nowrap;
+}
+
+.ccm-sidebar-toggle-btn {
+  background: linear-gradient(180deg, #ffffff 0%, #ece9d8 100%);
+  border: 1px solid #999999;
+  color: #333333;
+  width: 20px;
+  height: 20px;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.6rem;
+}
+
+.ccm-sidebar-toggle-btn:hover {
+  background: #ffffff;
+}
+
+.ccm-sidebar-nav {
+  flex: 1;
+  padding: 0.5rem 0.35rem;
+  overflow-y: auto;
+}
+
+.ccm-sidebar-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ccm-sidebar-item {
+  width: 100%;
+}
+
+.ccm-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.65rem;
+  color: #2b3e50;
+  text-decoration: none;
+  border-radius: 2px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.ccm-sidebar.collapsed .ccm-sidebar-link {
+  justify-content: center;
+  padding: 0.45rem 0;
+}
+
+.ccm-sidebar-bullet {
+  font-size: 1rem;
+  line-height: 1;
+  color: #777777;
+  font-weight: bold;
+}
+
+.ccm-sidebar-link:hover {
+  background-color: #e5e0cf;
+  border-color: #c7c2ac;
+  color: #000000;
+}
+
+.ccm-sidebar-link.active {
+  background: linear-gradient(180deg, #d2e4f5 0%, #b8d6f0 100%);
+  border: 1px solid #7f9db9;
+  color: #0c3866;
+  font-weight: 600;
+}
+
+.ccm-sidebar-link.active .ccm-sidebar-bullet {
+  color: #0c3866;
+}
+
+.ccm-sidebar-label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ccm-sidebar-badge {
+  background-color: #d8d3c1;
+  color: #333333;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 2px;
+  border: 1px solid #bab49f;
+}
