@@ -36,7 +36,7 @@ export interface UserProfile {
 export const apiService = createApi({
   reducerPath: 'apiService',
   baseQuery: fetchBaseQuery({
-    baseUrl: 'http://localhost:8080/api',
+    baseUrl: import.meta.env.VITE_CCM_API_BASE || '/api/ccm',
     prepareHeaders: (headers) => {
       const token = localStorage.getItem('ccm_token');
       if (token) {
